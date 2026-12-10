@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="sigless: a Solana wallet with no signature scheme" width="100%">
+</p>
+
 # sigless
 
 A Solana wallet that spends with **no signature scheme at all**. The wallet stores the SHA-256 hash of a secret. To spend, you first post a small commitment, wait for it to be finalized, then reveal the secret. The order of transactions on the chain does the job a signature normally does.
@@ -20,9 +24,15 @@ The wallet is an account owned by the sigless program. It stores a **lock**: the
 2. **Wait** until the commit is finalized, meaning the chain can no longer undo it.
 3. **Reveal.** You post the secret and the action. The program checks the secret against the lock, finds the earliest entry made by someone who knew the secret, runs its action, and stores the next lock.
 
+<p align="center"><img src="assets/diagrams/how-it-works.svg" alt="Step 1, commit: post a sealed entry. Step 2, wait until it is finalized. Step 3, reveal: show the secret, and the program runs the action and stores the next lock." width="100%"></p>
+
 Why a thief who sees your reveal loses: the thief learns the secret only after your entry is finalized. Anything the thief posts lands after yours. The program runs the **earliest** entry made with the secret, and that is yours. All the thief can do with your reveal is send it for you.
 
+<p align="center"><img src="assets/diagrams/earliest-wins.svg" alt="You commit, the commit is finalized, then you reveal. The thief sees the secret, commits their own entry and reveals it, and is rejected because an earlier entry exists." width="100%"></p>
+
 The same rule makes accidents safe. If you commit two different actions under one lock, by a double click or from two devices, the earlier one runs and the other can never run. Nothing gets weaker.
+
+<p align="center"><img src="assets/diagrams/two-commits.svg" alt="Two entries under one lock. The one committed first runs. The one committed second can never run." width="100%"></p>
 
 Each entry also names a last slot. After that slot the action is dead, but revealing the entry still moves the wallet to the next lock. So someone who blocks your reveal can delay a spend, but cannot turn the leaked secret into a theft.
 
@@ -58,7 +68,7 @@ Measured on devnet on 2026-12-10. LiteSVM gives the same sizes and compute units
 | Fee | 5,000 lamports | 10,000 lamports |
 | Extra wait | none | time to finality. A whole send took 5 to 6 seconds from the CLI. |
 | Weakens with reuse | yes, gradually | no |
-| Program size | 14,176 bytes | 23,792 bytes |
+| Program | 14,176 bytes, no upgrade authority | 23,792 bytes, no upgrade authority |
 
 Other numbers:
 
@@ -66,14 +76,14 @@ Other numbers:
 - Each entry adds 104 bytes to the wallet account. Whoever posts it pays the rent for those bytes (267,800 lamports on devnet on 2026-12-10). That rent stays in the wallet and can be spent after the next reveal. So spam is a gift to the wallet owner.
 - On devnet the commit was finalized about 0.2 seconds after it was confirmed, and the reveal landed 7 slots after the commit. Most of the 5 to 6 seconds is the CLI waiting for each transaction to confirm. On a local test validator with the older, slower finality the wait was about 15 seconds.
 
-The program is live on devnet: [`Gu26hRvFoKfpJLfGN2nZXFerHjkNm6gFjims9B6Dm5st`](https://explorer.solana.com/address/Gu26hRvFoKfpJLfGN2nZXFerHjkNm6gFjims9B6Dm5st?cluster=devnet). It still has an upgrade authority.
+The program is live on devnet: [`Gu26hRvFoKfpJLfGN2nZXFerHjkNm6gFjims9B6Dm5st`](https://explorer.solana.com/address/Gu26hRvFoKfpJLfGN2nZXFerHjkNm6gFjims9B6Dm5st?cluster=devnet). It was deployed with no upgrade authority, so nobody can change it. The deployed bytes are exactly what this repository builds.
 
 ## Try it
 
 You need Rust 1.97.1 or newer and a devnet keypair with some SOL at `~/.config/solana/id.json`. It pays fees and entry rent only.
 
 ```sh
-cargo install --path crates/cli --locked
+cargo install sigless --locked
 
 sigless new --program-id Gu26hRvFoKfpJLfGN2nZXFerHjkNm6gFjims9B6Dm5st
 sigless init                                   # create the wallet account
@@ -112,10 +122,11 @@ More detail in [SECURITY.md](SECURITY.md).
 ```sh
 cargo build-sbf --tools-version v1.53 --arch v3 --manifest-path crates/program/Cargo.toml
 cargo test --workspace
-cargo test -p sigless-program --test program -- --nocapture   # prints transaction sizes and compute units
+cargo test -p sigless-program --test instructions -- --nocapture   # prints transaction sizes and compute units
+cargo test -p sigless-program --test attacks -- --nocapture        # the attacks, with the cost of spam
 ```
 
-The tests named `attack_*` each play out one way of trying to break the wallet.
+Each test in [`attacks.rs`](crates/program/tests/attacks.rs) plays out one way of trying to break the wallet.
 
 Solana only accepts new programs built for sBPF v3, and deploying one needs Solana CLI 4.x.
 

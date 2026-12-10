@@ -14,6 +14,7 @@ Useful things to include: what you found, how to reproduce it, and what an attac
 - Seeing a pending reveal lets an attacker do one thing: send that same reveal.
 - Two different commits under one lock are harmless. The earlier one runs and the other can never run.
 - Holding back a reveal only delays it. After the entry's last slot, a reveal moves the wallet to the owner's next lock and runs nothing.
+- The on-chain program is deployed with no upgrade authority, so nobody can change it.
 - An entry works for one program, one wallet and one lock. A secret opens one lock on one cluster. The same master seed gives unrelated secrets on another cluster.
 
 ## What these claims rest on

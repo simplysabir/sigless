@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410">
+<style>
+.title{font:600 30px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#211C16}
+.kicker{font:500 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#C4432B;letter-spacing:2px}
+.sub{font:italic 17px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#6F6557}
+.h{font:600 20px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#211C16}
+.t{font:17px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#211C16}
+.m{font:15px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#6F6557}
+.code{font:500 14px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#211C16}
+.codem{font:12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#6F6557;letter-spacing:0.5px}
+.codes{font:500 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#C4432B;letter-spacing:0.5px}
+.ok{font:600 14px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#2F6B4F}
+.no{font:500 14px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#6F6557;text-decoration:line-through}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#211C16"/></marker>
+</defs>
+<rect width="1200" height="410" rx="14" fill="#F4EDDF"/>
+<rect x="0.75" y="0.75" width="1198.5" height="408.5" rx="14" fill="none" stroke="#D9CDB8" stroke-width="1.5"/>
+<text x="48" y="54" class="kicker" text-anchor="start">03 · ACCIDENTS</text>
+<text x="48" y="92" class="title" text-anchor="start">Committing twice weakens nothing</text>
+<text x="48" y="120" class="sub" text-anchor="start">A double click or a second device makes two entries under one lock. Only the earlier one can run.</text>
+<rect x="48" y="156" width="520" height="130" rx="6" fill="#FBF7EE" stroke="#211C16" stroke-width="1.5"/>
+<text x="72" y="190" class="codes" text-anchor="start">ENTRY 0 · COMMITTED FIRST</text>
+<line x1="72" y1="204" x2="544" y2="204" stroke="#D9CDB8" stroke-width="1.5"/>
+<text x="72" y="240" class="t" text-anchor="start">send 1 SOL to alice</text>
+<text x="72" y="268" class="ok" text-anchor="start">runs, and the wallet moves to the next lock</text>
+<polygon points="548.4,180.0 548.9,180.9 549.3,181.9 549.4,182.9 549.4,183.9 549.2,184.8 548.7,185.7 548.1,186.5 547.4,187.3 546.7,188.0 545.9,188.7 545.3,189.4 544.7,190.1 544.3,190.9 544.0,191.7 543.8,192.6 543.6,193.5 543.5,194.5 543.2,195.4 542.9,196.3 542.4,197.1 541.8,197.8 541.0,198.4 540.2,198.8 539.3,199.2 538.3,199.4 537.4,199.7 536.6,200.0 535.8,200.4 535.1,201.0 534.5,201.6 533.9,202.4 533.3,203.2 532.7,204.1 532.1,204.9 531.3,205.6 530.5,206.2 529.6,206.6 528.7,206.7 527.7,206.7 526.7,206.5 525.7,206.2 524.7,205.8 523.8,205.5 522.9,205.3 522.0,205.1 521.1,205.1 520.2,205.2 519.3,205.4 518.4,205.6 517.4,205.8 516.5,206.0 515.5,205.9 514.6,205.7 513.8,205.4 513.0,204.8 512.2,204.1 511.6,203.4 511.0,202.6 510.4,201.9 509.7,201.2 509.1,200.7 508.3,200.3 507.4,200.0 506.5,199.8 505.5,199.7 504.5,199.5 503.4,199.2 502.5,198.8 501.7,198.3 501.0,197.7 500.4,196.9 500.1,195.9 499.8,195.0 499.7,194.0 499.5,193.0 499.4,192.0 499.2,191.1 498.9,190.3 498.5,189.5 497.9,188.8 497.3,188.0 496.7,187.2 496.2,186.4 495.7,185.6 495.4,184.7 495.2,183.8 495.3,182.8 495.6,181.8 496.0,180.9 496.4,180.0 496.9,179.1 497.4,178.3 497.7,177.4 497.9,176.6 498.0,175.8 497.9,174.9 497.7,173.9 497.4,173.0 497.2,171.9 497.0,170.9 497.0,169.9 497.2,169.0 497.6,168.1 498.1,167.3 498.8,166.6 499.5,166.0 500.4,165.4 501.2,164.9 501.9,164.3 502.6,163.7 503.1,163.0 503.6,162.3 504.0,161.4 504.5,160.5 504.9,159.6 505.4,158.7 506.0,158.0 506.7,157.3 507.5,156.9 508.5,156.6 509.5,156.5 510.5,156.5 511.6,156.6 512.6,156.7 513.5,156.8 514.4,156.7 515.3,156.6 516.1,156.3 516.9,155.8 517.6,155.3 518.4,154.7 519.3,154.1 520.2,153.6 521.1,153.3 522.0,153.1 522.9,153.1 523.9,153.3 524.8,153.7 525.6,154.1 526.5,154.6 527.3,155.1 528.1,155.5 529.0,155.8 529.8,155.9 530.8,156.0 531.7,155.9 532.7,155.9 533.8,155.9 534.8,156.0 535.7,156.2 536.6,156.6 537.4,157.2 538.0,158.0 538.5,158.9 538.9,159.8 539.3,160.8 539.6,161.8 539.9,162.7 540.3,163.5 540.8,164.2 541.4,164.8 542.1,165.4 542.9,165.9 543.8,166.4 544.6,167.0 545.3,167.6 545.9,168.3 546.4,169.1 546.7,170.0 546.8,171.0 546.8,171.9 546.7,172.9 546.6,173.9 546.6,174.8 546.6,175.7 546.7,176.5 547.0,177.4 547.4,178.2 547.9,179.1" fill="#C4432B"/>
+<circle cx="522" cy="180" r="18.7" fill="none" stroke="#9C3120" stroke-width="1.3"/>
+<line x1="519.4" y1="170.6" x2="516.8" y2="189.4" stroke="#9C3120" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="527.2" y1="170.6" x2="524.6" y2="189.4" stroke="#9C3120" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="512.6" y1="176.1" x2="531.4" y2="176.1" stroke="#9C3120" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="512.6" y1="183.9" x2="531.4" y2="183.9" stroke="#9C3120" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="632" y="156" width="520" height="130" rx="6" fill="#FBF7EE" stroke="#D9CDB8" stroke-width="1.5"/>
+<text x="656" y="190" class="codem" text-anchor="start">ENTRY 1 · COMMITTED SECOND</text>
+<line x1="656" y1="204" x2="1128" y2="204" stroke="#D9CDB8" stroke-width="1.5"/>
+<text x="656" y="240" class="t" text-anchor="start">send 2 SOL to bob</text>
+<text x="656" y="268" class="no" text-anchor="start">can never run</text>
+<line x1="48" y1="322" x2="1152" y2="322" stroke="#D9CDB8" stroke-width="1.5"/><text x="600" y="358" class="t" text-anchor="middle">A hash-based signature gets weaker each time a key signs. Here there is nothing to wear out.</text>
+</svg>

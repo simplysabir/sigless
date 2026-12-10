@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+<style>
+.title{font:600 30px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#211C16}
+.kicker{font:500 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#C4432B;letter-spacing:2px}
+.sub{font:italic 17px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#6F6557}
+.h{font:600 20px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#211C16}
+.t{font:17px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#211C16}
+.m{font:15px 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;fill:#6F6557}
+.code{font:500 14px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#211C16}
+.codem{font:12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#6F6557;letter-spacing:0.5px}
+.codes{font:500 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#C4432B;letter-spacing:0.5px}
+.ok{font:600 14px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#2F6B4F}
+.no{font:500 14px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#6F6557;text-decoration:line-through}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#211C16"/></marker>
+</defs>
+<rect width="1200" height="470" rx="14" fill="#F4EDDF"/>
+<rect x="0.75" y="0.75" width="1198.5" height="468.5" rx="14" fill="none" stroke="#D9CDB8" stroke-width="1.5"/>
+<text x="48" y="54" class="kicker" text-anchor="start">02 · WHY IT IS SAFE</text>
+<text x="48" y="92" class="title" text-anchor="start">A thief who sees the secret is already too late</text>
+<text x="48" y="120" class="sub" text-anchor="start">The program runs the earliest entry made with the secret. Yours was there first.</text>
+<text x="48" y="205" class="codem" text-anchor="start">YOU</text><line x1="170" y1="200" x2="1152" y2="200" stroke="#D9CDB8" stroke-width="1.5"/>
+<text x="48" y="289" class="codem" text-anchor="start">THIEF</text><line x1="170" y1="284" x2="1152" y2="284" stroke="#D9CDB8" stroke-width="1.5"/>
+<line x1="440" y1="160" x2="440" y2="326" stroke="#C4432B" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="440" y="350" class="codes" text-anchor="middle">your commit is finalized</text>
+<polygon points="317.3,200.0 317.6,200.6 317.8,201.2 317.9,201.9 317.9,202.5 317.8,203.1 317.5,203.7 317.1,204.3 316.6,204.8 316.1,205.2 315.6,205.7 315.2,206.1 314.8,206.6 314.6,207.1 314.4,207.7 314.3,208.2 314.2,208.8 314.0,209.5 313.9,210.1 313.7,210.7 313.3,211.2 312.9,211.6 312.4,212.0 311.9,212.3 311.3,212.5 310.7,212.7 310.1,212.9 309.5,213.1 309.0,213.4 308.6,213.7 308.2,214.1 307.8,214.6 307.4,215.2 307.0,215.7 306.6,216.3 306.1,216.8 305.6,217.1 305.0,217.4 304.4,217.5 303.7,217.5 303.1,217.3 302.4,217.1 301.8,216.9 301.2,216.7 300.6,216.5 300.0,216.4 299.4,216.4 298.8,216.5 298.3,216.6 297.6,216.8 297.0,216.9 296.4,217.0 295.8,217.0 295.2,216.8 294.6,216.6 294.1,216.2 293.6,215.8 293.2,215.3 292.8,214.8 292.4,214.3 292.0,213.9 291.5,213.5 291.0,213.3 290.5,213.1 289.9,213.0 289.2,212.9 288.5,212.7 287.9,212.6 287.2,212.3 286.7,212.0 286.2,211.5 285.9,211.0 285.7,210.4 285.5,209.8 285.4,209.1 285.3,208.5 285.2,207.9 285.1,207.3 284.9,206.7 284.6,206.2 284.3,205.7 283.9,205.2 283.5,204.7 283.1,204.2 282.8,203.7 282.6,203.1 282.5,202.5 282.6,201.8 282.7,201.2 283.0,200.6 283.3,200.0 283.6,199.4 283.9,198.9 284.1,198.3 284.3,197.8 284.3,197.2 284.2,196.6 284.1,196.0 283.9,195.4 283.8,194.7 283.7,194.1 283.7,193.4 283.8,192.8 284.0,192.2 284.4,191.7 284.8,191.2 285.3,190.8 285.9,190.5 286.4,190.1 286.9,189.7 287.3,189.3 287.7,188.9 288.0,188.4 288.3,187.8 288.5,187.3 288.8,186.7 289.1,186.1 289.5,185.6 290.0,185.2 290.6,184.9 291.2,184.7 291.8,184.6 292.5,184.6 293.2,184.7 293.8,184.8 294.5,184.8 295.1,184.8 295.6,184.7 296.1,184.5 296.6,184.2 297.2,183.8 297.7,183.5 298.2,183.1 298.8,182.8 299.4,182.5 300.0,182.4 300.6,182.4 301.2,182.6 301.8,182.8 302.4,183.1 302.9,183.4 303.5,183.7 304.0,184.0 304.5,184.2 305.1,184.3 305.7,184.3 306.4,184.3 307.0,184.2 307.7,184.2 308.4,184.3 309.0,184.4 309.6,184.7 310.1,185.1 310.5,185.6 310.8,186.2 311.1,186.8 311.3,187.5 311.5,188.1 311.7,188.7 312.0,189.2 312.3,189.7 312.7,190.1 313.2,190.4 313.7,190.8 314.2,191.1 314.8,191.5 315.2,191.9 315.6,192.4 315.9,192.9 316.1,193.5 316.2,194.1 316.2,194.7 316.2,195.4 316.1,196.0 316.1,196.6 316.1,197.2 316.2,197.7 316.4,198.3 316.6,198.8 317.0,199.4" fill="#C4432B"/>
+<circle cx="300" cy="200" r="12.2" fill="none" stroke="#9C3120" stroke-width="1.2"/>
+<text x="300" y="170" class="code" text-anchor="middle">commit</text>
+<circle cx="640" cy="200" r="8" fill="#211C16" stroke="#211C16" stroke-width="1.5"/>
+<text x="640" y="174" class="code" text-anchor="middle">reveal: the secret is now public</text>
+<line x1="648" y1="208" x2="740" y2="273" stroke="#211C16" stroke-width="1.2" marker-end="url(#arrow)"/>
+<circle cx="750" cy="284" r="8" fill="#FBF7EE" stroke="#211C16" stroke-width="1.5"/>
+<text x="750" y="314" class="codem" text-anchor="middle">sees the secret</text>
+<circle cx="900" cy="284" r="8" fill="#FBF7EE" stroke="#211C16" stroke-width="1.5"/>
+<text x="900" y="314" class="codem" text-anchor="middle">commits own entry</text>
+<circle cx="1060" cy="284" r="8" fill="#FBF7EE" stroke="#211C16" stroke-width="1.5"/>
+<text x="1060" y="314" class="codem" text-anchor="middle">reveals it</text>
+<text x="1152" y="258" class="code" text-anchor="end">rejected: an earlier entry exists</text>
+<text x="1152" y="174" class="ok" text-anchor="end">runs</text>
+<line x1="48" y1="390" x2="1152" y2="390" stroke="#D9CDB8" stroke-width="1.5"/><text x="600" y="426" class="t" text-anchor="middle">Holding your reveal back does not help either: after the entry's last slot, it only moves the wallet to your next lock.</text>
+</svg>

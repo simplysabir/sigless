@@ -3,7 +3,9 @@
 mod amount;
 mod chain;
 mod commands;
+mod demo;
 mod pending;
+mod session;
 mod wallet_file;
 
 use std::path::PathBuf;
@@ -79,7 +81,7 @@ enum Demo {
 
 fn main() -> Result<()> {
     let cli = Cli::parse();
-    let options = commands::Options {
+    let options = session::Options {
         wallet_path: cli.wallet,
         fee_payer_path: cli.fee_payer,
         rpc_url: cli.url,
@@ -94,7 +96,7 @@ fn main() -> Result<()> {
         Command::Send { to, sol } => commands::send(&options, to, sol),
         Command::Rotate => commands::rotate(&options),
         Command::Resume => commands::resume(&options),
-        Command::Demo(Demo::Steal) => commands::demo_steal(&options),
-        Command::Demo(Demo::Double) => commands::demo_double(&options),
+        Command::Demo(Demo::Steal) => demo::demo_steal(&options),
+        Command::Demo(Demo::Double) => demo::demo_double(&options),
     }
 }
