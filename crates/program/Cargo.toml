@@ -1,0 +1,52 @@
+[package]
+name = "sigless-program"
+description = "Solana program for sigless wallets, which spend by committing to and then revealing a hash secret instead of signing."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+# The on-chain build uses platform-tools v1.53, which ships rustc 1.89.
+rust-version = "1.89"
+keywords = ["solana", "post-quantum", "commit-reveal", "wallet", "pinocchio"]
+categories = ["cryptography::cryptocurrencies"]
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[features]
+default = []
+# Leave out the program entrypoint so other crates can use this one as a library.
+no-entrypoint = []
+# Off-chain helpers: secret derivation and instruction builders.
+client = ["no-entrypoint", "dep:hmac", "dep:sha2"]
+
+[dependencies]
+# "account-resize" lets the wallet account grow on Commit and shrink on Reveal.
+pinocchio = { version = "0.12", features = ["account-resize"] }
+pinocchio-system = "0.7"
+solana-address = "2.8"
+# The "sha2" feature is only used off-chain. On Solana the crate calls the sol_sha256 syscall instead.
+solana-sha256-hasher = { version = "3.1", features = ["sha2"] }
+thiserror = { version = "2", default-features = false }
+hmac = { version = "0.13", optional = true }
+sha2 = { version = "0.11", default-features = false, optional = true }
+
+# Finding a PDA off-chain needs curve math. On Solana it is a syscall instead.
+[target.'cfg(not(target_os = "solana"))'.dependencies]
+solana-address = { version = "2.8", features = ["curve25519"] }
+
+[dev-dependencies]
+litesvm = "0.18.3"
+sigless-program = { path = ".", features = ["client"] }
+solana-compute-budget-interface = "3.1"
+solana-instruction = "~3.5"
+solana-keypair = "3.1.2"
+solana-message = "4.6"
+solana-signer = "3.0.1"
+solana-instruction-error = "2.5"
+solana-transaction = "4.3"
+solana-transaction-error = "3.4"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

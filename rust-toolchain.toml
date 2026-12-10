@@ -1,0 +1,5 @@
+# Host toolchain for tests and the CLI. Applies only inside this repo.
+# LiteSVM's dependencies need rustc 1.97.1 or newer.
+# The on-chain program is built separately with `cargo build-sbf --tools-version v1.53 --arch v3` (rustc 1.89).
+[toolchain]
+channel = "1.98.1"
